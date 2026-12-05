@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/sozo.netlify.app](https://github.com/MarshMeadow/sozo.netlify.app)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # Sozo - Your Anime Companion
 
 ![147311591](https://github.com/user-attachments/assets/3e141d1e-c9ae-46ef-a308-3fb5e20fcdd9)
